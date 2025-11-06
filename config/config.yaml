@@ -1,0 +1,2 @@
+data_path: data/raw/stock_data.csv
+model_path: saved_models/model.pkl
